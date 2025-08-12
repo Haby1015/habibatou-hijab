@@ -1,9 +1,12 @@
+/* --- Style général --- */
 body {
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     margin: 0;
-    background: #fdf8f5;
+    background: #fdf8f5; /* Beige clair */
+    color: #333;
 }
 
+/* --- En-tête --- */
 header {
     background: linear-gradient(90deg, #d4a373, #b07b4f);
     color: white;
@@ -13,39 +16,60 @@ header {
 
 header h1 {
     font-family: 'Georgia', serif;
-    font-size: 26px;
+    font-size: 28px;
     margin: 5px 0;
 }
 
-nav a {
-    color: white;
+/* --- Menu navigation --- */
+nav {
+    background-color: #a97d65; /* Marron doux */
+    padding: 10px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    margin: 0;
+    padding: 0;
+}
+
+nav ul li {
     margin: 0 15px;
+}
+
+nav ul li a {
+    color: white;
     text-decoration: none;
     font-weight: bold;
+    transition: color 0.3s;
 }
 
-nav a:hover {
-    text-decoration: underline;
+nav ul li a:hover {
+    color: #fdd5b1; /* Beige clair au survol */
 }
 
-/* Bannière */
+/* --- Bannière --- */
 .banniere {
     text-align: center;
     padding: 50px 20px;
-    background: url('banniere.jpg') no-repeat center/cover;
-    color: white;
-    text-shadow: 1px 1px 5px black;
+    background: linear-gradient(90deg, #f7d7c4, #d4a373); /* Dégradé élégant */
 }
 
 .banniere h2 {
+    font-family: 'Playfair Display', serif;
     font-size: 36px;
+    color: #5a3e2b; /* Marron foncé */
+    margin-bottom: 10px;
 }
 
 .banniere p {
+    font-family: 'Poppins', sans-serif;
     font-size: 18px;
+    color: #6e4b34; /* Marron clair */
 }
 
-/* Produits */
+/* --- Produits --- */
 .produits {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
@@ -80,6 +104,7 @@ nav a:hover {
     color: #b07b4f;
 }
 
+/* --- Boutons --- */
 button {
     background: #d4a373;
     color: white;
@@ -95,44 +120,36 @@ button:hover {
     background: #b07b4f;
 }
 
+/* --- Formulaire de contact --- */
+form {
+    display: flex;
+    flex-direction: column;
+    width: 300px;
+    margin: auto;
+}
+
+form input, form textarea {
+    margin: 5px 0;
+    padding: 8px;
+}
+
+form button {
+    background-color: #a97d65;
+    color: white;
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+}
+
+form button:hover {
+    background-color: #8b5a3c;
+}
+
+/* --- Pied de page --- */
 footer {
     text-align: center;
     padding: 15px;
     background: #d4a373;
     color: white;
     margin-top: 20px;
-}
-/* Bannière */
-.banniere {
-    text-align: center;
-    padding: 50px 20px;
-    background: url('banniere.jpg') no-repeat center/cover;
-    color: #5a3e2b; /* Marron foncé */
-    text-shadow: none; /* On retire l'ombre noire */
-}
-
-.banniere h2 {
-    font-size: 36px;
-    color: #5a3e2b; /* Marron foncé */
-}
-
-.banniere p {
-    font-size: 18px;
-    color: #6e4b34; /* Marron clair */
-}
-.banniere {
-    text-align: center;
-    padding: 50px 20px;
-    background: linear-gradient(90deg, #f7d7c4, #d4a373);
-    color: #5a3e2b;
-}
-
-.banniere h2 {
-    font-size: 36px;
-    color: #5a3e2b;
-}
-
-.banniere p {
-    font-size: 18px;
-    color: #6e4b34;
 }
